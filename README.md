@@ -1,24 +1,13 @@
-# React + TypeScript + Vite
+# vite-react
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+vite-react — Enterprise Sovereign AIOS Node in Constellation-25 & FacePrintPay (Cygel Sampson White / #MrGGTP). Exposes 0 verified DB capabilities and 30 tracked modules with RPA + NLP build automation.
 
-While this project uses React, Vite supports many popular JS frameworks. [See all the supported frameworks](https://vitejs.dev/guide/#scaffolding-your-first-vite-project).
+## 5-Stage RPA + NLP Build Flow
+1. Instruction Input & Schema Boot (`./entrypoint_chain.sh`)
+2. NLP Analysis & Biometric Auth (FacePrintPay)
+3. Portal & Canvas Generation (`index.html`, `canvas.html`, `sponsorship.html`)
+4. Build & Packaging (`Dockerfile`, `SHA256SUMS`)
+5. Deployment & Total Recall (`c25-total-recall-manifest.json`)
 
-## Deploy Your Own
-
-Deploy your own Vite project with Vercel.
-
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/vercel/examples/tree/main/framework-boilerplates/vite-react&template=vite-react)
-
-_Live Example: https://vite-react-example.vercel.app_
-
-### Deploying From Your Terminal
-
-You can deploy your new Vite project with a single command from your terminal using [Vercel CLI](https://vercel.com/download):
-
-```shell
-$ vercel
-```
-
-## Parental Context
-- [How the AiMetaverse Came to Life](https://aimetaverse.cloud) (`.aios/parental_context.json`)
+## Entrypoints
+- `./entrypoint_chain.sh` (`schema.sql` -> `app.py` -> `index.html`)
